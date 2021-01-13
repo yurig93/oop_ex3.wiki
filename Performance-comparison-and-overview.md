@@ -39,7 +39,7 @@ Each result is a dictionary with the following structure:
 It can be easily parsed and transformed to other formats like CSV.
 
 ### Summary
-It seems that the Java implemenataion is both faster then my Python and NetworkX implementation. This can be due to that nature of the interpreted language and/or an unoptimized data-structure that was used.
+It seems that the Java implementation is both faster than my Python and NetworkX implementation. This can be due to that nature of the interpreted language and/or an unoptimized data-structure that was used.
 
 ### Gotchas
 - Recursion depth needed to be made higher since some graph were too much to handle for the stack. Both for Python and Java.
