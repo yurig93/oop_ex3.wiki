@@ -16,7 +16,7 @@ I created an [expected.json](https://github.com/yurig93/oop_ex3/blob/main/data/e
 
 Now we are ready to produce the test results. The [expected.json](https://github.com/yurig93/oop_ex3/blob/main/data/expected.json) was read by the following scripts([produce_results_python.py](https://github.com/yurig93/oop_ex3/blob/main/scripts/produce_results_python.py),  [produce_results_networkx.py](https://github.com/yurig93/oop_ex3/blob/main/scripts/produce_results_networkx.py)) for getting the parameters that were used for each of the graphs and algorithms. An equivalent was created at the Java implementation producing a results file with a similar data structure. The scripts ran the algorithms and produced results in the following files: [results_java.json](https://github.com/yurig93/oop_ex3/blob/main/data/results_java.json), [results_python.json](https://github.com/yurig93/oop_ex3/blob/main/data/results_python.json), [results_networkx.json](https://github.com/yurig93/oop_ex3/blob/main/data/results_networkx.json)
 
-Now that we have results from all implementation its time to compare them.
+Now that we have results from all implementations its time to compare them.
 Note: `connected_component` and `connected_components` were not tested on NetworkX.
 
 ### Comparing results
