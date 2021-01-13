@@ -4,6 +4,7 @@
 - [Results file structure](#results-file-structure)
 - [Summary](#summary)
 - [Gotchas](#gotchas)
+- [Testing machine](#testing-machine)
 
 ### What was tested?
 The validity of the data and the running times of the following algorithms were tested: `load`, `shortest_path`, `connected_components`, `connected_component`
@@ -42,3 +43,7 @@ It seems that the Java implemenataion is both faster then my Python and NetworkX
 
 ### Gotchas
 - Recursion depth needed to be made higher since some graph were too much to handle for the stack. Both for Python and Java.
+
+### Testing machine
+Testing was conducted on Mac OSX, Quad-Core Intel Core i5 2.4GHz, 16GB RAM, 256GB SSD. 
+Python 3.8.2 and OpenJDK 15.0.1. 
