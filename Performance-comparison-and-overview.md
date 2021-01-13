@@ -52,7 +52,7 @@ It can be easily parsed and transformed to other formats like CSV. Note `run_tim
 It seems that the Java implementation is both faster than my Python and NetworkX implementation. This can be due to the nature of the interpreted language and/or an unoptimized data-structure that was used.
 
 ### Gotchas
-- Recursion depth needed to be made higher since some graph were too much to handle for the stack. Both for Python and Java.
+- Recursion depth needed to be made higher since some graphs were too much to handle for the stack. Both for Python and Java.
 
 ### Testing machine
 Testing was conducted on Mac OSX, Quad-Core Intel Core i5 2.4GHz, 16GB RAM, 256GB SSD. 
