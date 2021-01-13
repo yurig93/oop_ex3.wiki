@@ -22,7 +22,7 @@ Note: `connected_component` and `connected_components` were not tested on Networ
 ### Comparing results
 The results [results_java.json](https://github.com/yurig93/oop_ex3/blob/main/data/results_java.json), [results_python.json](https://github.com/yurig93/oop_ex3/blob/main/data/results_python.json), [results_networkx.json](https://github.com/yurig93/oop_ex3/blob/main/data/results_networkx.json) were compared using the following script [plot_ensure_data_is_valid.py](https://github.com/yurig93/oop_ex3/blob/main/scripts/plot_ensure_data_is_valid.py)
 
-The script compared all the results from all the implemenations and ensured they match. It then produced a plot for each of the graph files with the running times for the algorithm. Plots can be found [here.](https://github.com/yurig93/oop_ex3/tree/main/data/plots)
+The script compared all the results from all the implementations and ensured they match. It then produced a plot for each of the graph files with the running times for the algorithm. Plots can be found [here.](https://github.com/yurig93/oop_ex3/tree/main/data/plots)
 
 ![Plot](/yurig93/oop_ex3/blob/main/data/plots/G_1000_8000_1.json.png?raw=true "Plot")
 
@@ -36,10 +36,20 @@ Each result is a dictionary with the following structure:
                                              "run_time": 0}}}
 ```
 
-It can be easily parsed and transformed to other formats like CSV.
+Example:
+```
+{"G_30000_240000_0.json": {"shortest_path":
+                               {"result": [3467, 27802, 25433, 11200, 22514, 29132, 28690, 12534],
+                                "run_time": 296,
+                                "conf": {"src": 3467.0,
+                                         "dest": 12534.0}}
+                           }}
+```
+
+It can be easily parsed and transformed to other formats like CSV. Note `run_time` is in milliseconds.
 
 ### Summary
-It seems that the Java implementation is both faster than my Python and NetworkX implementation. This can be due to that nature of the interpreted language and/or an unoptimized data-structure that was used.
+It seems that the Java implementation is both faster than my Python and NetworkX implementation. This can be due to the nature of the interpreted language and/or an unoptimized data-structure that was used.
 
 ### Gotchas
 - Recursion depth needed to be made higher since some graph were too much to handle for the stack. Both for Python and Java.
