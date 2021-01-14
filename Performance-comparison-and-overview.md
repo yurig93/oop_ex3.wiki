@@ -1,5 +1,5 @@
-- [What was tested?](#what-was-tested-)
-- [How was the test conducted?](#how-was-the-test-conducted-)
+- [What was tested?](#what-was-tested)
+- [How was the test conducted?](#how-was-the-test-conducted)
 - [Comparing results](#comparing-results)
 - [Results file structure](#results-file-structure)
 - [Summary](#summary)
